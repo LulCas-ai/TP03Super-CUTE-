@@ -1,0 +1,20 @@
+{
+  "name": "tp03",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LulCas-ai/TP03Super-CUTE-#readme",
+  "bugs": {
+    "url": "https://github.com/LulCas-ai/TP03Super-CUTE-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LulCas-ai/TP03Super-CUTE-.git"
+  },
+  "license": "ISC",
+  "author": "Lucas y andy (sigma moment)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
