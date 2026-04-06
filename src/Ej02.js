@@ -9,7 +9,7 @@ function agregarProducto(nombre, precio) {
 
     let productos = prod.productos;
     let txt = "["
-
+    
     productos.forEach(P => {
         txt = txt + `{ "nombre": "${P.nombre}", "precio": "${P.precio}" },\n `
     });
