@@ -1,7 +1,5 @@
 [{ "nombre": "Mouse", "precio": "1500" },
  { "nombre": "Teclado", "precio": "3500" },
- { "nombre": "frenkel", "precio": "5" },
- { "nombre": "elian", "precio": "invaluable" },
- { "nombre": "elian", "precio": "invaluable" },
- { "nombre": "elian", "precio": "invaluable" }
+ { "nombre": "frenkel", "precio": "5" }
+
 ]

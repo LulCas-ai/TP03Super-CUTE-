@@ -12,9 +12,13 @@ function mostrarProd() {
 
 let productos = mostrarProd()
 
-productos.forEach(P => {
-    console.log(P.nombre);
-});
 
+
+
+function monstrarCons() {
+    productos.forEach(P => {
+        console.log(P.nombre);
+    });
+}
 
 export default { productos }
