@@ -1,19 +1,19 @@
 import fs from "node:fs";
-import prod from "./Ej01.js";
 
+function generarCSV() {
+    const TXT = fs.readFileSync("./src/archivosUsados/productos.json", "utf-8");
 
-const data = prod;
+    let productos = JSON.parse(TXT);
 
+    let csv = "nombre,precio\n";
 
-const headers = array.forEach(P => {
-    P
-});
+    productos.forEach(P => {
+        csv = csv + `${P.nombre},${P.precio}\n`;
+    });
 
-const csv = [
-  headers.join(","), data.map(row => headers.map(field => row[field]).join(","))
-].join("\n");
+    fs.writeFileSync("./src/archivosUsados/productos.csv", csv);
 
+    console.log("Archivo productos.csv generado correctamente");
+}
 
-fs.writeFileSync("data.csv", csv);
-
-console.log("Archivo CSV creado!");
+generarCSV();

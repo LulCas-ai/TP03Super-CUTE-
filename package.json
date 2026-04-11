@@ -21,7 +21,10 @@
     "Ej03": "node src/EJ03.js",
     "Ej04": "node src/EJ04.js",
     "Ej05": "node src/EJ05.js",
-    "Ej06": "node src/EJ06.js"
+    "Ej06": "node src/Ej06.js",
+    "Ej07": "node src/Ej07.js",
+    "Ej08": "node src/Ej08.js",
+    "Ej09": "node src/Ej09.js"
   },
   "dependencies": {
     "dayjs": "^1.11.20"
