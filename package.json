@@ -1,0 +1,32 @@
+{
+  "name": "tp03",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LulCas-ai/TP03Super-CUTE-#readme",
+  "bugs": {
+    "url": "https://github.com/LulCas-ai/TP03Super-CUTE-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LulCas-ai/TP03Super-CUTE-.git"
+  },
+  "license": "ISC",
+  "author": "Lucas y andy (sigma moment)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "Ej01": "node src/EJ01.js",
+    "Ej02": "node src/EJ02.js",
+    "Ej03": "node src/EJ03.js",
+    "Ej04": "node src/EJ04.js",
+    "Ej05": "node src/EJ05.js",
+    "Ej06": "node src/Ej06.js",
+    "Ej07": "node src/Ej07.js",
+    "Ej08": "node src/Ej08.js",
+    "Ej09": "node src/Ej09.js"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.20"
+  }
+}
